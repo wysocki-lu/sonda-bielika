@@ -72,6 +72,10 @@ W mailach do klienta biznesowego Bielik domyślnie pisze per "Ty" ("Twojego bizn
 - Tematy ograniczone do marketingu; slop Bielika w innych domenach (prawo, medycyna) może wyglądać inaczej.
 - Prompty po polsku i format "copywriter agencji": inna rama (np. czat konsumencki) może zmieniać maniery.
 
+## English summary
+
+We generated 60 Polish marketing texts with Bielik 11B (the only major natively Polish LLM) using neutral prompts with zero style instructions, then measured phrase frequencies, n-grams and typography. Key finding: Polish AI slop is different from English slop. Only 7 of 75 banned phrases from English-derived anti-slop lists appeared at all. Instead, the model opens 42% of texts with an assistant preamble ("Oto propozycja..."), inserts 489 markdown bolds into plain-text formats, defaults to informal "ty" register in business emails, and produces exactly zero em-dashes, so the most famous English AI tell does not transfer to Polish. Corpus, methodology, limitations and a standalone reproduction script included.
+
 ## Licencja
 
 Kod i opracowanie: MIT, (c) 2026 Grzegorz Wysocki. Teksty w `dane/korpus/` zostały wygenerowane modelem Bielik-11B-v3.0-Instruct i są publikowane jako dane badawcze; model na licencji Apache 2.0 (SpeakLeash).
