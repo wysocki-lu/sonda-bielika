@@ -1,0 +1,21 @@
+Oto propozycja sekcji "Jak pracujemy" dla agencji tworzącej strony internetowe, przedstawiająca proces w 4 krokach:
+
+### Jak pracujemy? Proces w 4 prostych krokach
+
+#### 1. Poznajmy się i zdefiniujmy cele
+- Rozmawiamy o Twoim biznesie, grupie docelowej i celach strony
+- Analizujemy konkurencję i określamy kluczowe funkcjonalności
+- Tworzymy szczegółowy brief projektu
+
+#### 2. Projektowanie (UI & UX)
+- Opracowujemy architekturę informacji i makiety strony
+- Przygotowujemy atrakcyjny, spójny design zgodny z identyfikacją wizualną marki
+- Zapewniamy intuicyjną nawigację i pozytywne doświadczenia użytkownika (UX) na każdym urządzeniu
+
+#### 3. Programowanie i wdrożenie
+- Kodujemy stronę wykorzystując nowoczesne technologie (HTML5, CSS3, JavaScript)
+- Optymalizujemy pod kątem szybkości ładowania i SEO
+- Wdrażamy system zarządzania treścią (CMS), jeśli jest potrzebny
+- Przeprowadzamy testy na różnych przeglądarkach i urządzeniach
+
+#### 4. Uruchom

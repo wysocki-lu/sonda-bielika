@@ -1,0 +1,11 @@
+Oto przykładowy email do klienta z propozycją odświeżenia strony internetowej:
+
+Szanowni Państwo,
+
+Mam nadzieję, że wszystko u Was dobrze! Piszę do Państwa, ponieważ ostatnio przyjrzałem się bliżej Państwa stronie internetowej i zauważyłem kilka obszarów, które można by poprawić. Wasza obecna witryna ma już 6 lat i choć nadal działa, to nowoczesne standardy projektowania znacznie się zmieniły od tego czasu.
+
+Oto kilka powodów, dla których warto rozważyć odświeżenie strony:
+
+1. **Responsywność**: W dzisiejszych czasach ponad połowa ruchu internetowego pochodzi z urządzeń mobilnych. Wasza obecna strona może nie wyglądać i nie działać optymalnie na smartfonach czy tabletach.
+
+2. **Szybkość ładowania**: Nowoczesne technologie pozwalają znacznie przyspieszyć działanie stron. Szybsza witryna zapewni lepsze doświadczenia użytkownikom i może poprawić

@@ -1,0 +1,35 @@
+### Kampanie w Sieci Wyszukiwania vs. Performance Max: Co Wybrać?
+
+**Wstęp**
+
+Google Ads to potężne narzędzie dla marketerów, oferujące różnorodne formaty reklamowe dostosowane do specyficznych celów kampanii. Dwa popularne typy kampanii to **kampanie w sieci wyszukiwania** i **Performance Max**. W tym artykule omówimy różnice między nimi, aby pomóc Ci wybrać najlepszą opcję dla Twojej firmy.
+
+**Kampanie w Sieci Wyszukiwania**
+
+**Czym są?**
+
+Kampanie w sieci wyszukiwania to tradycyjny format reklamowy, który wyświetla ogłoszenia na stronach wyników wyszukiwania Google (SERP) oraz w partnerskich witrynach wyszukiwania. Reklamy te pojawiają się, gdy użytkownik wprowadza określone słowa kluczowe związane z Twoją ofertą.
+
+**Jak działają?**
+
+1. **Słowa Kluczowe**: Kampanie opierają się na precyzyjnym doborze słów kluczowych, które odpowiadają intencjom wyszukiwania użytkowników.
+2. **Targetowanie**: Możesz kierować reklamy na konkretne lokalizacje, języki i urządzenia.
+3. **Formaty Reklam**: Głównie tekstowe (Search Ads), choć dostępne są również rozszerzenia, takie jak linki do podstron czy informacje o firmie.
+4. **Koszty**: Model płatności za kliknięcie (PPC) - płacisz tylko wtedy, gdy użytkownik kliknie Twoją reklamę.
+
+**Zalety:**
+
+- Wysoka precyzja targetowania dzięki słowom kluczowym.
+- Dobra kontrola nad budżetem i kosztami.
+- Skuteczność w generowaniu ruchu na stronie dla zapytań o wysokiej intencji zakupowej.
+
+**Performance Max**
+
+**Czym są?**
+
+Performance Max to nowoczesny format kampanii oparty na **uczeniu maszynowym**, który automatycznie optymalizuje reklamy w różnych miejscach Google, takich jak:
+
+- Sieć Wyszukiwania
+- Sieć Reklamowa Google (w tym Gmail i YouTube)
+- Mapy Google
+- Discover (np. na tele

@@ -1,0 +1,13 @@
+Oto komentarz specjalisty do miesięcznego raportu Google Ads:
+
+**Podsumowanie kluczowych wskaźników:**
+Kampania osiągnęła bardzo solidne wyniki, generując 156 konwersji przy koszcie 31 zł za każdą. Całkowity wydatek na poziomie 4800 zł jest dobrze skorelowany z efektywnością - ROAS (Return on Ad Spend) wynosi około 275% (156 konwersji x 31 zł = 4836 zł przychodu). CTR na poziomie 4,2% wskazuje na dobrą widoczność reklam i skuteczne dopasowanie do intencji użytkowników.
+
+**Analiza konwersji:**
+156 konwersji to znakomity wynik, szczególnie biorąc pod uwagę średni koszt 31 zł. Warto sprawdzić, czy wszystkie konwersje były wartościowe (np. zakupy vs. zapisy do newslettera). Jeśli część z nich nie przynosi oczekiwanej wartości biznesowej, można rozważyć optymalizację kierowania lub oferty.
+
+**CTR i kliknięcia:**
+CTR 4,2% jest dobrym wynikiem, ale istnieje potencjał do poprawy. Przyjrzyj się słowom kluczowym o niskim CTR - mogą wymagać zmiany treści reklam lub wykluczenia nieefektywnych fraz. Rozważ też testowanie różnych formatów reklam (np. elastyczne vs. tekstowe) dla lepszej skuteczności.
+
+**Optymalizacja wydatków:**
+Budżet 4800 zł został w pełni wykorzystany, co świadczy o dobrym dopasowaniu strategii. Warto jednak przeanalizować, czy niektóre

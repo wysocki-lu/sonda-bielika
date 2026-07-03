@@ -1,0 +1,25 @@
+**Podsumowanie projektu - Nowa strona internetowa dla [Nazwa firmy]**
+
+Szanowni Państwo,
+
+Z przyjemnością informujemy o zakończeniu prac nad nową stroną internetową dla [Nazwa firmy]. Poniżej znajdą Państwo szczegółowe podsumowanie wykonanych działań oraz plan kolejnych kroków.
+
+**Co zostało zrobione?**
+1. **Projekt i układ strony**: Stworzyliśmy nowoczesny, responsywny design dostosowany do urządzeń mobilnych i komputerów.
+2. **Strona główna**: Zaprojektowaliśmy atrakcyjną stronę startową z kluczowymi informacjami o firmie, usługach i ofercie.
+3. **8 podstron**:
+   - O nas
+   - Usługi (np. budowa domów, remonty, instalacje)
+   - Realizacje (galeria projektów)
+   - Referencje (opinie klientów)
+   - Kontakt (formularz, mapa, dane kontaktowe)
+   - FAQ (często zadawane pytania)
+   - Blog (artykuły branżowe)
+   - Kariera (oferty pracy)
+4. **Optymalizacja SEO**: Zaimplementowaliśmy rozwiązania poprawiające widoczność strony w wyszukiwarkach.
+5. **Integracje**: Dodaliśmy media społecznościowe, mapy Google i inne niezbędne narzędzia.
+6. **Testy**: Przeprowadziliśmy testy wydajności i kompatybilności na różnych urządzeniach.
+
+**Co dalej?**
+1. **Publikacja strony**: Planowana data to [data]. Prosimy o potwierdzenie gotowości do uruchomienia.
+2. **Szkolenie z obsługi CMS**: Zorganizujemy sesję szkoleniową, aby Państwa zespół

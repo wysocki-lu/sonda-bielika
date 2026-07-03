@@ -1,0 +1,30 @@
+Instagram to platforma wizualna, dlatego kluczem do sukcesu są atrakcyjne i spójne treści graficzne. Oto krótki poradnik, jak przygotować materiały graficzne do kampanii na Instagramie:
+
+1. Format i wymiary:
+- Posty pionowe (9:16): 1080x1080 px
+- Posty poziome (4:5): 1080x1350 px
+- Karuzele (4:5, maks. 10 kafelków): 1080x1080 px każdy
+- Stories (9:16): 1080x1920 px
+
+2. Spójność wizualna:
+- Używaj tej samej palety kolorów, czcionek i filtrów we wszystkich postach
+- Stosuj podobne układy graficzne dla łatwiejszego rozpoznawania marki
+
+3. Tekst:
+- Ogranicz tekst do minimum, maksymalnie kilka zdań na post
+- Używaj dużych, czytelnych czcionek (min. 16px)
+- Umieszczaj najważniejsze informacje w górnej części grafiki
+
+4. Jakość obrazu:
+- Minimalna rozdzielczość to 72 dpi, zalecane 300 dpi dla druku
+- Używaj plików .png lub .jpg wysokiej jakości
+- Unikaj kompresji stratnej (JPEG w formacie progresywnym)
+
+5. Elementy graficzne:
+- Dodaj logo marki w widocznym miejscu
+- Używaj ikon, emoji lub elementów nawiązujących do treści posta
+- Zachowaj odstępy między tekstem a krawędziami (min. 15px)
+
+6. Trendy:
+- Wykorzystuj aktualne trendy graficzne (np. gradienty, neony, minimalizm)
+- Dostosuj styl

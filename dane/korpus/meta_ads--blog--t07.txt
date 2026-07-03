@@ -1,0 +1,15 @@
+### Remarketing na Facebooku i Instagramie - Jak to działa i dlaczego warto go stosować?
+
+**Wprowadzenie**
+Remarketing to potężne narzędzie marketingowe, które pozwala firmom dotrzeć do osób, które już wyraziły zainteresowanie ich produktami lub usługami. Dzięki remarketingowi na Facebooku i Instagramie możesz skutecznie przypominać o sobie potencjalnym klientom, którzy odwiedzili Twoją stronę internetową, ale nie dokonali zakupu. W tym artykule wyjaśnimy, jak działa remarketing na tych platformach i kiedy warto go stosować.
+
+**Czym jest remarketing?**
+Remarketing to strategia marketingowa polegająca na ponownym dotarciu do użytkowników, którzy wcześniej weszli w interakcję z Twoją marką. Może to obejmować odwiedziny strony internetowej, dodanie produktu do koszyka, ale nie dokonanie zakupu, lub nawet polubienie posta na Facebooku.
+
+**Jak działa remarketing na Facebooku i Instagramie?**
+Aby skutecznie wykorzystać remarketing na Facebooku i Instagramie, musisz najpierw zainstalować Piksel Facebooka na swojej stronie internetowej. Piksel to mały fragment kodu, który śledzi działania użytkowników na Twojej stronie i pozwala Ci tworzyć niestandardowe grupy odbiorców.
+
+1. **Instalacja Piksela Facebooka**: Zainstaluj Piksel Facebooka na swojej stronie internetowej, aby śledzić działania użytkowników. Możesz to zrobić za pomocą Menedżera Reklam Facebooka lub narzędzi takich jak Google Tag Manager.
+2. **Tworzenie niestandardowych grup odbiorców**: Na podstawie danych z Piksela możesz tworzyć niestandardowe grupy odbiorców, np. osoby, które odwiedziły określoną stronę produktu, ale nie dokonały zakupu.
+3. **Tworzenie reklam remarketingowych**: Utwórz reklamy skierowane do tych grup odbiorców. Możesz użyć dynamicznego remarketingu, który automatycznie wyświetla produkty, które użytkownik oglądał na Twojej stronie.
+4. **Optymalizacja i testowanie**: Monitoruj wyniki swoich kampanii remarketing

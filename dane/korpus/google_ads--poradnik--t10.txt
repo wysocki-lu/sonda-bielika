@@ -1,0 +1,10 @@
+Strona docelowa (landing page) to kluczowy element każdej kampanii reklamowej w Google Ads. To ona decyduje o tym, czy użytkownik klikający w Twoją reklamę wykona pożądaną akcję (konwersję), np. zakup produktu, zapis na newsletter czy pobranie e-booka. Aby strona docelowa skutecznie realizowała cele kampanii, musi być dobrze przygotowana. Oto 5 kluczowych zasad, które pomogą Ci stworzyć landing page generujący konwersje:
+
+1. **Dopasuj treść i design do reklamy**  
+Twoja strona docelowa musi być spójna z przekazem reklamy, w którą kliknął użytkownik. Jeśli w reklamie obiecujesz „darmową dostawę”, na stronie docelowej musi to być wyraźnie widoczne. Użyj tych samych słów kluczowych i korzyści, aby uniknąć dezorientacji użytkownika.
+
+2. **Skup się na jednym celu**  
+Każda strona docelowa powinna mieć **jeden konkretny cel konwersji**. Czy to zakup, zapis na newsletter, czy pobranie materiału – nie rozpraszaj użytkownika zbędnymi elementami. Użyj wyraźnych przycisków CTA (Call To Action), np. „Kup teraz”, „Zapisz się” lub „Pobierz e-book”.
+
+3. **Optymalizuj pod kątem urządzeń mobilnych**  
+Ponad połowa ruchu w internecie pochodzi z urządzeń mobilnych. Upewnij się, że Twoja strona jest responsywna – ładuje się szybko na telefonach i tabletach, a przyciski CTA są łatwe do kliknięcia. Google Ads często kieruje ruch z reklam na urządzenia mobilne, wię

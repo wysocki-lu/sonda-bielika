@@ -1,0 +1,12 @@
+Oto propozycja treści e-maila do klienta wyjaśniającego okres "rozruchu" kampanii Meta Ads:
+
+---
+Temat: Ważne informacje o fazie rozruchowej Twojej kampanii Meta Ads
+
+Dzień dobry [Imię Klienta],
+
+Chciałbym wyjaśnić, dlaczego pierwsze dwa tygodnie po starcie kampanii Meta Ads są kluczowe dla jej późniejszego sukcesu. Jest to tzw. faza rozruchowa, która jest niezbędna z kilku powodów:
+
+1. Algorytmy uczenia się: System reklamowy Meta (Facebook/Instagram) potrzebuje czasu, aby "nauczyć się", komu najlepiej wyświetlać Twoje reklamy. Na początku algorytm testuje różne grupy odbiorców, aby znaleźć te najbardziej skuteczne.
+
+2. Optymalizacja kosztów: W pierwszych dniach system może wyświetlać reklamy szerszej grupie odbiorców, co jest normalne. Dopiero po zebraniu większej ilości danych możemy dokładniej targetować i optym

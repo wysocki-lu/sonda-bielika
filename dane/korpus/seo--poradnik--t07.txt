@@ -1,0 +1,23 @@
+Oto krótki poradnik dla właściciela firmy, który chce samodzielnie sprawdzić optymalizację swojej strony internetowej pod kątem SEO:
+
+1. Sprawdź słowa kluczowe:
+   - Użyj narzędzi takich jak Google Keyword Planner lub SEMrush, aby znaleźć odpowiednie słowa kluczowe dla swojej branży.
+   - Zbadaj, czy najważniejsze słowa kluczowe pojawiają się w tytułach stron (tagi <title>), nagłówkach (H1, H2 itd.), treści i meta opisach.
+   - Upewnij się, że słowa kluczowe są używane naturalnie i nie są nadmiernie powtarzane.
+
+2. Zweryfikuj strukturę URL:
+   - Adresy URL powinny być krótkie, opisowe i zawierać główne słowa kluczowe.
+   - Unikaj znaków specjalnych i numerów w adresach URL.
+
+3. Sprawdź szybkość ładowania strony:
+   - Użyj narzędzi takich jak Google PageSpeed Insights lub GTmetrix, aby ocenić wydajność swojej strony.
+   - Zoptymalizuj obrazy i skrypty, aby przyspieszyć ładowanie.
+
+4. Przeanalizuj treść:
+   - Upewnij się, że treści są unikalne, wartościowe i regularnie aktualizowane.
+   - Sprawdź, czy nagłówki (H1, H2 itd.) są poprawnie użyte i hierarchicznie uporządkowane.
+   - Zweryfikuj obecność alt tekstów dla obrazów zawierających słowa kluczowe.
+
+5. Oceń responsywność:
+   - Sprawdź, czy strona poprawnie wyświetla się na różnych urządzeniach (desktop, tablet, mobile).
+   - Użyj

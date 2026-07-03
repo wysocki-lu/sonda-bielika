@@ -1,0 +1,32 @@
+Oto propozycja artykułu na temat różnic między kampanią w sieci wyszukiwania a Performance Max w Google Ads:
+
+**Kampania w sieci wyszukiwania vs Performance Max - co wybrać?**
+
+Google Ads oferuje wiele formatów reklam, ale dwa z nich są szczególnie popularne: kampanie w sieci wyszukiwania i Performance Max. Czym się różnią i który wybrać dla swojego biznesu? Przeanalizujmy to krok po kroku.
+
+**Kampania w sieci wyszukiwania (Search Campaign)**
+
+* Cel: docieranie do użytkowników aktywnie szukających produktów lub usług
+* Miejsce wyświetlania: wyniki wyszukiwania Google, partnerzy wyszukiwania
+* Format: tekstowe reklamy z nagłówkiem i opisem
+* Kontrola: pełna kontrola nad słowami kluczowymi, targetowaniem lokalizacji, harmonogramem wyświetlania
+* Elastyczność: możliwość tworzenia wielu reklam dla różnych zapytań
+* Koszt: opłata za kliknięcie (CPC), płacisz tylko gdy ktoś kliknie Twoją reklamę
+
+**Performance Max Campaign**
+
+* Cel: maksymalizacja wyników we wszystkich zasobach Google (wyszukiwanie, GDN, YouTube, Gmail itp.)
+* Miejsce wyświetlania: różne platformy Google (w tym sieć reklamowa)
+* Format: automatycznie generowane reklamy na podstawie dostarczonych zasobów (tytuły, obrazy, filmy)
+* Kontrola: ograniczona kontrola nad targetowaniem, większy nacisk na algorytmy uczenia maszynowego
+* Elastyczność: automatyczne dostosowywanie reklam do różnych formatów i platform
+* Koszt: opłata za kliknięcie lub wyświetlenie, w zależności od celu kampanii
+
+**Kluczowe różnice**
+
+1. **Targetowanie**:
+   - Sieć wyszukiwania: precyzyjne targetowanie intencji użytkownika (szuka konkretnego produktu/usługi)
+   - Performance Max: szersze targetowanie, oparte na danych i zachowaniach użytkowników
+
+2. **Kontrola**:
+   - Sieć wyszukiwania: pełna kontrola nad
